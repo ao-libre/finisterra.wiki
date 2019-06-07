@@ -10,4 +10,6 @@
 * [Run client and server localhot](https://github.com/ao-libre/ao-java/wiki/run-client-and-server)
 * run cliente and server public
 * import project in intellij
+### graphics
+* [particle editor](https://libgdx.badlogicgames.com/ci/nightlies/runnables/)
 
