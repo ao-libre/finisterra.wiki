@@ -1,0 +1,2 @@
+First we find in Npc.dat the name of the Npc that we are looking for and then we follow the references of the image.
+https://cdn.discordapp.com/attachments/573645939663699988/588129323488116779/INdexar.png
