@@ -5,4 +5,5 @@ This is a colection of useful links for further reading about game development, 
   * [Concurrency](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html)
 
 ### libGDX
-* [Application](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/Application.html) (an introduction to how libGDX works and how an Application is built).
+* [Application](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/Application.html) (an introduction to how libGDX works internally and how an Application is built).
+* [Memory management](https://github.com/libgdx/libgdx/wiki/Memory-management) (about disposable resources and memory leaks)
