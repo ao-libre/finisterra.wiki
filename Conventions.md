@@ -1,0 +1,7 @@
+## NPC
+non player controller
+### NPC HOSTILE
+### NPC DOMABLE
+### NPC MASCOTA
+### NPC MERCHANT/EXCHANGE
+### NPC ASSISTANTS
