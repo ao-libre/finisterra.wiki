@@ -1,5 +1,8 @@
 This is a colection of useful links for further reading about game development, Java SE, dependencies, libraries, etc.
 
+### Generic readings
+* [Semantic Versioning](https://semver.org/) (about version numbers: MAJOR.MINOR.PATCH)
+
 ### Java
 * [The Java Tutorials (JDK 8)](https://docs.oracle.com/javase/tutorial/index.html) (practical guides for programmers, with exercises and examples).
   * [Concurrency](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html)
