@@ -1,4 +1,4 @@
-# Workflow ¿Cuales son los pasos correctos para realizar una contribución al código de manera "limpia?
+# Pasos correctos para realizar una contribución al código de manera "limpia
 
 ## 1 Crear un Branch en local
 `git checkout -b "nombreDelBRanch"`
