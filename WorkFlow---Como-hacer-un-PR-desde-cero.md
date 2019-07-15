@@ -23,7 +23,7 @@ Luego aplicamos el segundo commit:
 
 ## 4 Hacer el push del branch
 
-## 5 Desde github hacer el Pull Request
+## 5 Hacer el Pull Request desde github
 https://github.com/.../pulls allí se listaran los pull request que estén activos en el repositorio. Identifica el tuyo y sigue los pasos para crear el pull request.
 Los que creemos que son necesarios confirmar usamos `git add /carpeta/archivo.java`
 
