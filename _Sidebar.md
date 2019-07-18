@@ -12,6 +12,8 @@
 * import project in intellij
 ## graphics
 * [particle editor](https://libgdx.badlogicgames.com/ci/nightlies/runnables/)
+## balance
+* [spells parameter](https://github.com/ao-libre/ao-java/wiki/Parameters-of-Spells)
 ## external documentation
 * [Libgdx](https://github.com/libgdx/libgdx/wiki)
 
