@@ -1,5 +1,3 @@
-# Como instalar JDK en windows?
-
 ## Descargar e instalar:
 1. [Descargá el JDK](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html)
 2. Ejecutar el .exe para comenzar la instalación: Guardar ubicación para usar luego.
