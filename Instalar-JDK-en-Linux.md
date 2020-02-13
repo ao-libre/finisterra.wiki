@@ -4,6 +4,6 @@
 
 **Si tenés una distribución NO basada en Debian (Ubuntu, etc...) :**
 
-![http://www.basculasdatta.com.ar/wp-content/uploads/en-construccion.png](WIP)
+![https://cdn.discordapp.com/attachments/611972411759394827/677630566383747092/WIP.png](WIP)
 
 > A diferencia de Windows, no hace falta modificar las variables de entorno ya que se hace automáticamente.
