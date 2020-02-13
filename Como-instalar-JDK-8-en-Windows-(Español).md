@@ -4,16 +4,17 @@
 1. [Descargá el JDK](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html)
 2. Ejecutar el .exe para comenzar la instalación: Guardar ubicación para usar luego.
 
-## Crear/Actualizar variable de entorno JAVA_HOME (algunos IDE o plugins de Gradle lo piden):
+## Crear variable de entorno JAVA_HOME (algunos IDE o plugins de Gradle lo piden):
 Desde command line:
 1. Inicio
 2. Ejecutar > cmd.exe
 3. Ejecutar comando con la ubicacion, por ejemplo: `set JAVA_HOME=C:\Program Files\Java\jdk-13.0.2`
-> NOTA: Deben poner la ubicación del JDK **SIN EL `\bin`**
 
 Desde la interfaz grafica:
 1. Inicio -> Panel de control -> Sistema -> Configuración Avanzada -> Variables de Entorno
 2. Agregar la ubicación de la instalación de la JDK (carpeta bin) a la variable PATH.
+
+> NOTA: Deben poner la ubicación del JDK **SIN EL `\bin`**
 
 ## Actualizar variable de entorno PATH (agregar la ubicación de la jdk):
 Desde command line:
