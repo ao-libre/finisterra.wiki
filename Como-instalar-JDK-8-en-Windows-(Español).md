@@ -13,8 +13,7 @@ Desde command line:
 
 Desde la interfaz grafica:
 1. Inicio -> Panel de control -> Sistema -> Configuración Avanzada -> Variables de Entorno
-2. Agregar la ubicación de la instalación de la JDK (carpeta bin) a la variable PATH, de forma que quede algo como:
-> 'C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-13.0.2\bin'
+2. Agregar la ubicación de la instalación de la JDK (carpeta bin) a la variable PATH.
 
 ## Actualizar variable de entorno PATH (agregar la ubicación de la jdk):
 Desde command line:
