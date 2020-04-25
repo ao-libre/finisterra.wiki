@@ -1,0 +1,1 @@
+/tp mapa x y
