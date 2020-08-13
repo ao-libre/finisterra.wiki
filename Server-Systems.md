@@ -8,7 +8,7 @@
 * AccountSystem
 * ServerNotificationProcessor
 * FluidEntityPlugin
-* ComponentSystem
+* [ComponentSystem](https://github.com/ao-libre/finisterra/wiki/ComponentSystem)
 * EntityFactorySystem
 * IntervalSystem
 * ServerReferenceSystem
