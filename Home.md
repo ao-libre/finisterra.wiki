@@ -6,6 +6,7 @@ Wiki de desarrollo de AO Java.
 1. [Empezar](#Empezar)
 2. [Dependencias](#Dependencias)
 3. [Meter mano](#Meter-mano)
+3. [Indice](#Meter-mano)
 
 
 ## Empezar
@@ -26,3 +27,11 @@ Ver la página [Guía de git](Guía-de-git).
 ## Meter mano
 
 `todo`
+
+## Indice
+### Server
+1. [Running the server]()
+2. [Systems]()
+
+### Shared files
+1. [Components]()
