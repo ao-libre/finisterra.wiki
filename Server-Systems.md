@@ -1,7 +1,7 @@
 [<< Back to home](https://github.com/ao-libre/finisterra/wiki)
 
 * [ClearSystem](https://github.com/ao-libre/finisterra/wiki/ClearSystem)
-* [ConfigurationSystem]()
+* [ConfigurationSystem](https://github.com/jmpala/finisterra/wiki/ConfigurationSystem)
 * [ServerSystem]()
 * EntityJsonSerializer
 * UserSystem
