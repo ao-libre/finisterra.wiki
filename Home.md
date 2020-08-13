@@ -34,4 +34,4 @@ Ver la página [Guía de git](Guía-de-git).
 2. [Systems](https://github.com/ao-libre/finisterra/wiki/Server-Systems)
 
 ### Shared files
-1. [Components]()
+1. [Components](https://github.com/ao-libre/finisterra/wiki/Components)
