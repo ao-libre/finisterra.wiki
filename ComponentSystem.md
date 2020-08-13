@@ -10,7 +10,7 @@ Also, the following useful methods are provided:
 * `getComponents()` returns all the components that belongs to an **Entity**, filtered by the `Visibility` requested
 * `satisfies()` returns true only if the requested component class is found on the requested `Visibility`
 
-[<< Back to Server Systems](https://github.com/ao-libre/finisterra/wiki/ServerSystem)
+[<< Back to Server Systems](https://github.com/ao-libre/finisterra/wiki/Server-Systems)
 
 
 
