@@ -30,7 +30,7 @@ Ver la página [Guía de git](Guía-de-git).
 
 ## Indice
 ### Server
-1. [Running the server]()
+1. [Running the server](https://github.com/ao-libre/finisterra/wiki/Running-the-server)
 2. [Systems]()
 
 ### Shared files
