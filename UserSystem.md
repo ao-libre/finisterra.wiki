@@ -10,4 +10,6 @@ We can find the following methods:
 
 * `userExists()` receives a String, that belongs to the name of an account. The system checks that the file belonging to the account is created inside de folder defined on `Charfile.DIR_CHARFILES`. Returns True if successful
 
+* `saved()` obtains the character **Entity** and validates that it has associated the **components** character and name. If True, the system calls `componentSystem.getComponents` with a `ComponentSystem.Visibility.SERVER`, this returns all the `Entities` related to the character that then will be saved (if they are not empty), into the characters directory `Charfile.DIR_CHARFILES`. Finally, the system will execute the code sent as paramenter `Gdx.app.postRunnable()`
+
 * `loadUser()` returns a Future object containing a thread with the task of loading the user data (located inside the directory `Charfile.DIR_CHARFILES`). The Future object contains all the **Entities** related to the user account, that are also registered into the **world** by the `entityFactorySystem.create(components)`.
