@@ -13,3 +13,5 @@ We can find the following methods:
 * `saved()` obtains the character **Entity** and validates that it has associated the **components** character and name. If True, the system calls `componentSystem.getComponents` with a `ComponentSystem.Visibility.SERVER`, this returns all the `Entities` related to the character that then will be saved (if they are not empty), into the characters directory `Charfile.DIR_CHARFILES`. Finally, the system will execute the code sent as paramenter `Gdx.app.postRunnable()`
 
 * `loadUser()` returns a Future object containing a thread with the task of loading the user data (located inside the directory `Charfile.DIR_CHARFILES`). The Future object contains all the **Entities** related to the user account, that are also registered into the **world** by the `entityFactorySystem.create(components)`.
+
+[<< Back to Server Systems](https://github.com/ao-libre/finisterra/wiki/Server-Systems)
