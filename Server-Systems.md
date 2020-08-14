@@ -3,7 +3,7 @@
 * [ClearSystem](https://github.com/ao-libre/finisterra/wiki/ClearSystem)
 * [ConfigurationSystem](https://github.com/jmpala/finisterra/wiki/ConfigurationSystem)
 * [ServerSystem](https://github.com/ao-libre/finisterra/wiki/ServerSystem)
-* EntityJsonSerializer
+* [EntityJsonSerializer](https://github.com/ao-libre/finisterra/wiki/EntityJsonSerializer)
 * UserSystem
 * AccountSystem
 * ServerNotificationProcessor
