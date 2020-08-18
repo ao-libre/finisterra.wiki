@@ -5,7 +5,7 @@
 * [ServerSystem](https://github.com/ao-libre/finisterra/wiki/ServerSystem)
 * [EntityJsonSerializer](https://github.com/ao-libre/finisterra/wiki/EntityJsonSerializer)
 * [UserSystem](https://github.com/ao-libre/finisterra/wiki/UserSystem)
-* AccountSystem
+* [AccountSystem](https://github.com/ao-libre/finisterra/wiki/AccountSystem)
 * ServerNotificationProcessor
 * FluidEntityPlugin
 * [ComponentSystem](https://github.com/ao-libre/finisterra/wiki/ComponentSystem)
