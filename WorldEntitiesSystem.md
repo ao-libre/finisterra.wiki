@@ -1,4 +1,4 @@
-`PassiveSystem` that 
+`PassiveSystem` that manages the **Entities** on the `world`
 
 * `registerEntity(int id)` the system calls the `MapSystem` to update the Entities into the map
 
