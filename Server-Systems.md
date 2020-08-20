@@ -21,7 +21,7 @@
 * SpellSystem
 * ObjectSystem
 * ModifierSystem
-* WorldEntitiesSystem
+* [WorldEntitiesSystem](https://github.com/ao-libre/finisterra/wiki/WorldEntitiesSystem)
 * PhysicalCombatSystem
 * RangedCombatSystem
 * CharacterTrainingSystem
