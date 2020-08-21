@@ -37,7 +37,7 @@
 * RespawnSystem
 * BuffSystem
 * CommandSystem
-* EntityUpdateSystem
+* [EntityUpdateSystem](https://github.com/ao-libre/finisterra/wiki/EntityUpdateSystem)
 * MessageSystem
 * TagManager
 * MovementSystem
