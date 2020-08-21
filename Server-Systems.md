@@ -7,7 +7,7 @@
 * [UserSystem](https://github.com/ao-libre/finisterra/wiki/UserSystem)
 * [AccountSystem](https://github.com/ao-libre/finisterra/wiki/AccountSystem)
 * ServerNotificationProcessor
-* FluidEntityPlugin
+* [FluidEntityPlugin](https://github.com/ao-libre/finisterra/wiki/FluidEntityPlugin)
 * [ComponentSystem](https://github.com/ao-libre/finisterra/wiki/ComponentSystem)
 * EntityFactorySystem
 * IntervalSystem
